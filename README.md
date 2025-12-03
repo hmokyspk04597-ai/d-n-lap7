@@ -1,3 +1,14 @@
+<!-- 
+  ========================================================================
+  BẢN QUYỀN MÃ NGUỒN (SOURCE CODE COPYRIGHT)
+  ------------------------------------------------------------------------
+  Chủ sở hữu: Suôn
+  Mã sinh viên: pk 04597
+  Chuyên ngành: Lập trình ứng dụng Trí tuệ nhân tạo (AI)
+  
+  Copyright © 2025 Suôn. All Rights Reserved.
+  ========================================================================
+-->
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
 <head>
@@ -15,7 +26,7 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     
-    <!-- Markdown Parser (for Gemini responses) -->
+    <!-- Markdown Parser -->
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
     <script>
@@ -23,10 +34,10 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: '#0ea5e9',   /* Sky Blue */
-                        secondary: '#6366f1', /* Indigo */
-                        dark: '#0f172a',      /* Slate 900 */
-                        card: '#1e293b',      /* Slate 800 */
+                        primary: '#0ea5e9',
+                        secondary: '#6366f1',
+                        dark: '#0f172a',
+                        card: '#1e293b',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -34,7 +45,6 @@
                     },
                     animation: {
                         'blob': 'blob 7s infinite',
-                        'spin-slow': 'spin 3s linear infinite',
                     },
                     keyframes: {
                         blob: {
@@ -50,20 +60,10 @@
     </script>
 
     <style>
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0f172a; 
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #334155; 
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #0ea5e9; 
-        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0ea5e9; }
 
         .gradient-text {
             background: linear-gradient(to right, #0ea5e9, #6366f1);
@@ -77,7 +77,6 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
         
-        /* Loading animation for AI */
         .typing-indicator span {
             display: inline-block;
             width: 6px;
@@ -117,7 +116,6 @@
                 </div>
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-8">
-                        <!-- Dropdown cho Trang chủ -->
                         <div class="relative group inline-block">
                             <a href="#home" class="hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium inline-flex items-center">
                                 Trang chủ <i class="fas fa-chevron-down ml-1 text-xs opacity-70"></i>
@@ -130,14 +128,12 @@
                             </div>
                         </div>
                         
-                        <!-- Dropdown cho Giới thiệu (Mới thêm) -->
                         <div class="relative group inline-block">
                             <a href="#about" class="hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium inline-flex items-center">
                                 Giới thiệu <i class="fas fa-chevron-down ml-1 text-xs opacity-70"></i>
                             </a>
                             <div class="absolute left-0 mt-0 w-48 bg-card border border-slate-700 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left z-50">
                                 <a href="#about" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700 hover:text-white rounded-t-md">Thông tin chi tiết</a>
-                                <!-- Link tới ảnh IMG_0454.jpg -->
                                 <a href="./IMG_0454.jpg" target="_blank" class="block px-4 py-2 text-sm text-slate-300 hover:bg-slate-700 hover:text-white rounded-b-md">
                                     <i class="fas fa-image mr-2 text-purple-400"></i>Ảnh kỷ niệm
                                 </a>
@@ -149,7 +145,6 @@
                         <a href="#contact" class="bg-primary hover:bg-sky-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-all">Liên hệ</a>
                     </div>
                 </div>
-                <!-- Mobile menu button -->
                 <div class="-mr-2 flex md:hidden">
                     <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-700 focus:outline-none">
                         <i class="fas fa-bars text-xl"></i>
@@ -157,21 +152,17 @@
                 </div>
             </div>
         </div>
-        <!-- Mobile Menu -->
+        
         <div class="md:hidden hidden bg-card border-b border-slate-700" id="mobile-menu">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <a href="#home" onclick="toggleMobileMenu()" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Trang chủ</a>
-                <!-- Submenu item for mobile -->
                 <a href="https://drive.google.com/file/d/1_GI8ZTswLlMTvMtuqgbIR8sB8yiclS0a/view?usp=sharing" target="_blank" onclick="toggleMobileMenu()" class="text-slate-400 hover:text-white block px-6 py-2 rounded-md text-sm font-medium border-l-2 border-slate-700 ml-3 bg-slate-800/50">
                     <i class="fab fa-google-drive mr-2 text-green-500"></i>Tài liệu Drive
                 </a>
-
                 <a href="#about" onclick="toggleMobileMenu()" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Giới thiệu</a>
-                <!-- Submenu item for mobile (Giới thiệu) -->
                 <a href="./IMG_0454.jpg" target="_blank" onclick="toggleMobileMenu()" class="text-slate-400 hover:text-white block px-6 py-2 rounded-md text-sm font-medium border-l-2 border-slate-700 ml-3 bg-slate-800/50">
                     <i class="fas fa-image mr-2 text-purple-400"></i>Ảnh kỷ niệm
                 </a>
-
                 <a href="#skills" onclick="toggleMobileMenu()" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Kỹ năng</a>
                 <a href="#ai-lab" onclick="toggleMobileMenu()" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium"><i class="fas fa-sparkles text-yellow-400"></i> AI Lab</a>
                 <a href="#contact" onclick="toggleMobileMenu()" class="text-primary font-bold block px-3 py-2 rounded-md text-base">Liên hệ</a>
@@ -203,14 +194,11 @@
                 </div>
             </div>
             <div class="w-full md:w-1/2 flex justify-center relative">
-                <!-- Avatar Circle Background -->
                 <div class="w-64 h-64 md:w-80 md:h-80 relative">
                     <div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-full animate-pulse opacity-75 blur-xl"></div>
                     <div class="relative w-full h-full rounded-full bg-card border-4 border-slate-700 overflow-hidden flex items-center justify-center">
-                         <!-- Placeholder Icon for User -->
                          <i class="fas fa-user-astronaut text-9xl text-slate-500"></i>
                     </div>
-                    <!-- Floating Icons -->
                     <div class="absolute -top-4 -right-4 bg-card p-3 rounded-lg border border-slate-700 shadow-xl animate-bounce delay-100">
                         <i class="fab fa-python text-3xl text-yellow-400"></i>
                     </div>
@@ -228,7 +216,6 @@
             <h2 class="text-3xl font-bold text-center text-white mb-12">
                 <span class="border-b-4 border-primary pb-2">Thông Tin Cá Nhân</span>
             </h2>
-            
             <div class="glass-card rounded-2xl p-8 md:p-12 shadow-2xl">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                     <div class="space-y-4 font-mono text-sm md:text-base">
@@ -258,9 +245,6 @@
                         <p class="text-slate-400 leading-relaxed mb-4">
                             Tôi tin rằng trí tuệ nhân tạo là chìa khóa để giải quyết các vấn đề phức tạp trong tương lai. Với mã số sinh viên <strong>pk 04597</strong>, tôi đang nỗ lực học tập và nghiên cứu để trở thành một kỹ sư AI chuyên nghiệp.
                         </p>
-                        <p class="text-slate-400 leading-relaxed">
-                            Mục tiêu của tôi là phát triển các ứng dụng thông minh có khả năng hỗ trợ con người trong đời sống và công việc hàng ngày.
-                        </p>
                     </div>
                 </div>
             </div>
@@ -273,9 +257,7 @@
             <h2 class="text-3xl font-bold text-center text-white mb-16">
                 <span class="border-b-4 border-secondary pb-2">Kỹ Năng Chuyên Môn</span>
             </h2>
-
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Skill Card 1 -->
                 <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-all duration-300 transform hover:-translate-y-2 group">
                     <div class="w-12 h-12 bg-yellow-500/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-yellow-500/30">
                         <i class="fab fa-python text-2xl text-yellow-400"></i>
@@ -283,8 +265,6 @@
                     <h3 class="text-xl font-semibold text-white mb-2">Python & Algorithms</h3>
                     <p class="text-slate-400 text-sm">Thành thạo lập trình Python, xử lý dữ liệu với NumPy, Pandas.</p>
                 </div>
-
-                <!-- Skill Card 2 -->
                 <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-all duration-300 transform hover:-translate-y-2 group">
                     <div class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-500/30">
                         <i class="fas fa-brain text-2xl text-orange-400"></i>
@@ -292,8 +272,6 @@
                     <h3 class="text-xl font-semibold text-white mb-2">Machine Learning</h3>
                     <p class="text-slate-400 text-sm">Scikit-learn, xây dựng mô hình hồi quy, phân loại, clustering.</p>
                 </div>
-
-                <!-- Skill Card 3 -->
                 <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-all duration-300 transform hover:-translate-y-2 group">
                     <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-blue-500/30">
                         <i class="fas fa-project-diagram text-2xl text-blue-400"></i>
@@ -301,8 +279,6 @@
                     <h3 class="text-xl font-semibold text-white mb-2">Deep Learning</h3>
                     <p class="text-slate-400 text-sm">Kiến thức cơ bản về Neural Networks, TensorFlow/Keras.</p>
                 </div>
-
-                <!-- Skill Card 4 -->
                 <div class="glass-card p-6 rounded-xl hover:bg-slate-800 transition-all duration-300 transform hover:-translate-y-2 group">
                     <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-green-500/30">
                         <i class="fas fa-database text-2xl text-green-400"></i>
@@ -314,11 +290,9 @@
         </div>
     </section>
 
-    <!-- NEW FEATURE: AI Innovation Lab -->
+    <!-- AI Innovation Lab -->
     <section id="ai-lab" class="py-20 bg-gradient-to-b from-dark to-slate-900 relative overflow-hidden">
-        <!-- Decoration -->
         <div class="absolute top-0 right-0 w-64 h-64 bg-purple-600/10 rounded-full blur-3xl pointer-events-none"></div>
-
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center mb-12">
                 <span class="inline-block py-1 px-3 rounded-full bg-purple-500/20 text-purple-300 text-xs font-bold mb-4 border border-purple-500/30 uppercase tracking-wide">
@@ -331,7 +305,6 @@
                     Bạn đang tìm kiếm ý tưởng cho dự án AI tiếp theo? Nhập một lĩnh vực bất kỳ, trợ lý AI của tôi sẽ gợi ý một giải pháp sáng tạo kèm theo công nghệ phù hợp.
                 </p>
             </div>
-
             <div class="glass-card rounded-2xl p-1 border-2 border-purple-500/30 shadow-lg shadow-purple-900/20">
                 <div class="bg-dark/80 rounded-xl p-6 md:p-8">
                     <div class="flex flex-col md:flex-row gap-4 mb-6">
@@ -346,8 +319,6 @@
                             <i class="fas fa-magic"></i>
                         </button>
                     </div>
-
-                    <!-- AI Result Container -->
                     <div id="aiResult" class="hidden">
                         <div class="border-t border-slate-700 pt-6">
                             <div class="flex items-start gap-4">
@@ -356,15 +327,11 @@
                                 </div>
                                 <div class="flex-1">
                                     <h4 class="text-purple-400 font-bold text-sm mb-1 uppercase tracking-wide">Gemini Suggestion</h4>
-                                    <div id="aiContent" class="text-slate-300 text-sm md:text-base leading-relaxed markdown-content">
-                                        <!-- Content goes here -->
-                                    </div>
+                                    <div id="aiContent" class="text-slate-300 text-sm md:text-base leading-relaxed markdown-content"></div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- Loading State -->
                     <div id="aiLoading" class="hidden py-8 text-center">
                         <div class="typing-indicator flex justify-center mb-2">
                             <span></span><span></span><span></span>
@@ -376,12 +343,11 @@
         </div>
     </section>
 
-    <!-- Project Placeholder Section -->
+    <!-- Projects Section -->
     <section class="py-20 bg-dark/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold text-center text-white mb-12">Dự Án Đã Thực Hiện</h2>
             <div class="grid md:grid-cols-2 gap-8">
-                <!-- Project 1 -->
                 <div class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors">
                     <div class="h-48 bg-slate-700 flex items-center justify-center relative group">
                         <i class="fas fa-robot text-6xl text-slate-500"></i>
@@ -398,8 +364,6 @@
                         </div>
                     </div>
                 </div>
-
-                <!-- Project 2 -->
                 <div class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-secondary transition-colors">
                     <div class="h-48 bg-slate-700 flex items-center justify-center relative group">
                         <i class="fas fa-camera text-6xl text-slate-500"></i>
@@ -439,14 +403,12 @@
                     <div class="relative">
                         <label class="block text-sm font-medium text-slate-400 mb-1 flex justify-between">
                             Tin nhắn
-                            <!-- AI Rewrite Button -->
-                            <button type="button" onclick="rewriteMessage()" class="text-xs text-primary hover:text-white flex items-center gap-1 transition-colors">
+                            <button type="button" onclick="rewriteMessage()" id="btnRewrite" class="text-xs text-primary hover:text-white flex items-center gap-1 transition-colors">
                                 <i class="fas fa-sparkles"></i> Dùng AI viết lại
                             </button>
                         </label>
                         <textarea id="messageInput" rows="4" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="Nội dung..."></textarea>
                         
-                        <!-- AI Loading Overlay for Textarea -->
                         <div id="rewriteLoading" class="hidden absolute inset-0 bg-slate-900/80 flex items-center justify-center rounded-lg z-10 backdrop-blur-sm">
                             <div class="text-primary text-sm font-bold flex flex-col items-center">
                                 <i class="fas fa-circle-notch fa-spin text-2xl mb-2"></i>
@@ -460,7 +422,6 @@
                 </form>
             </div>
 
-            <!-- Social Links -->
             <div class="mt-12 flex justify-center space-x-6">
                 <a href="#" class="text-slate-400 hover:text-white text-2xl transition-colors"><i class="fab fa-github"></i></a>
                 <a href="#" class="text-slate-400 hover:text-blue-600 text-2xl transition-colors"><i class="fab fa-linkedin"></i></a>
@@ -468,7 +429,6 @@
             </div>
         </div>
         
-        <!-- Custom Notification -->
         <div id="toast" class="fixed bottom-5 right-5 bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-24 transition-transform duration-300 flex items-center gap-3 z-50">
             <i class="fas fa-check-circle"></i>
             <span>Đã gửi tin nhắn thành công!</span>
@@ -479,101 +439,127 @@
     <footer class="bg-dark border-t border-slate-800 py-8">
         <div class="max-w-7xl mx-auto px-4 text-center">
             <p class="text-slate-500 text-sm">
-                &copy; 2024 Suôn (pk 04597). All Rights Reserved.
+                &copy; 2025 Suôn. All Rights Reserved.
             </p>
         </div>
     </footer>
 
     <!-- JavaScript logic -->
     <script>
-        // --- CONFIGURATION ---
-        // Vui lòng điền API Key của bạn vào đây
-        const apiKey = "AIzaSyA5XsK3A1Gz8_McGaJLeYA6sLpeBWV4ImY"; 
-        // ---------------------
-
-        // GEMINI API FUNCTION
+        // --- CẤU HÌNH API ---
+        const apiKey = "AIzaSyDKrYB1_7hIwm74kyTnUZB8rHnUWXua0WM"; 
+        
+        // --- HÀM GỌI API GEMINI (PHIÊN BẢN MỚI - TỰ ĐỘNG CHỌN MODEL) ---
         async function callGemini(prompt, systemInstruction = "") {
-            if (!apiKey) {
-                alert("Vui lòng nhập API Key vào biến 'apiKey' trong code để sử dụng tính năng AI!");
+            if (!apiKey || apiKey === "") {
+                alert("Lỗi: Chưa có API Key.");
                 return null;
             }
 
-            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
-            
-            const payload = {
-                contents: [{ parts: [{ text: prompt }] }],
-                systemInstruction: { parts: [{ text: systemInstruction }] }
-            };
+            // Danh sách toàn diện các model để đảm bảo chạy được trên mọi môi trường (Preview, GitHub, Local)
+            const modelsToTry = [
+                "gemini-2.5-flash-preview-09-2025", // Thử model Preview trước (để chạy ngay tại đây)
+                "gemini-1.5-flash",                 // Model chuẩn cho GitHub/Production
+                "gemini-1.5-flash-8b",              // Model nhẹ
+                "gemini-pro"                        // Model cũ ổn định
+            ];
 
-            try {
-                const response = await fetch(url, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
-                });
-
-                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+            for (const model of modelsToTry) {
+                console.log(`Đang thử model: ${model}...`);
+                const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
                 
-                const data = await response.json();
-                return data.candidates?.[0]?.content?.parts?.[0]?.text || "Không thể tạo nội dung.";
-            } catch (error) {
-                console.error("Gemini API Error:", error);
-                return "Đã xảy ra lỗi khi kết nối với AI. Vui lòng thử lại sau.";
+                const payload = {
+                    contents: [{ parts: [{ text: prompt }] }],
+                    systemInstruction: { parts: [{ text: systemInstruction }] }
+                };
+
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const data = await response.json();
+                        return data.candidates?.[0]?.content?.parts?.[0]?.text || "Không có nội dung.";
+                    }
+                    
+                    // Nếu lỗi 404 (Model không tìm thấy), thử cái tiếp theo
+                    if (response.status === 404) {
+                        console.warn(`Model ${model} bị lỗi 404. Đang chuyển sang model khác...`);
+                        continue;
+                    }
+
+                    // Nếu lỗi khác, ném lỗi để dừng vòng lặp hoặc xử lý
+                    const errorData = await response.json();
+                    throw new Error(`Lỗi ${response.status}: ${errorData.error?.message}`);
+
+                } catch (error) {
+                    console.error(`Thất bại với model ${model}:`, error);
+                    // Nếu là model cuối cùng mà vẫn lỗi
+                    if (model === modelsToTry[modelsToTry.length - 1]) {
+                        alert(`Lỗi kết nối AI: ${error.message}\nVui lòng kiểm tra Console (F12) để biết chi tiết.`);
+                        return null;
+                    }
+                }
             }
+            return null;
         }
 
-        // Feature 1: AI Project Generator
+        // --- TÍNH NĂNG 1: GỢI Ý DỰ ÁN AI ---
         async function generateProjectIdea() {
-            const topic = document.getElementById('projectTopic').value.trim();
+            const topicInput = document.getElementById('projectTopic');
+            const topic = topicInput.value.trim();
+            const btnGenerate = document.getElementById('btnGenerate');
+            
             if (!topic) return alert("Vui lòng nhập một lĩnh vực!");
 
-            // Show loading, hide result
             document.getElementById('aiLoading').classList.remove('hidden');
             document.getElementById('aiResult').classList.add('hidden');
-            document.getElementById('btnGenerate').disabled = true;
-            document.getElementById('btnGenerate').classList.add('opacity-50', 'cursor-not-allowed');
+            btnGenerate.disabled = true; 
+            btnGenerate.classList.add('opacity-50', 'cursor-not-allowed');
 
-            const systemPrompt = "Bạn là một chuyên gia tư vấn dự án AI sáng tạo. Hãy đề xuất một ý tưởng dự án lập trình AI thú vị, ngắn gọn và khả thi cho sinh viên dựa trên lĩnh vực người dùng cung cấp. Bao gồm: Tên dự án, Mô tả ngắn (2-3 câu), và Công nghệ sử dụng (Tech Stack). Format trả về dạng Markdown.";
-            const userPrompt = `Hãy gợi ý một ý tưởng dự án AI về chủ đề: ${topic}`;
+            const systemPrompt = "Bạn là chuyên gia tư vấn dự án AI. Hãy đề xuất 1 ý tưởng ngắn gọn, sáng tạo. Format Markdown.";
+            const userPrompt = `Gợi ý dự án AI về: ${topic}`;
 
             const result = await callGemini(userPrompt, systemPrompt);
 
-            // Hide loading
             document.getElementById('aiLoading').classList.add('hidden');
-            document.getElementById('btnGenerate').disabled = false;
-            document.getElementById('btnGenerate').classList.remove('opacity-50', 'cursor-not-allowed');
+            btnGenerate.disabled = false;
+            btnGenerate.classList.remove('opacity-50', 'cursor-not-allowed');
 
             if (result) {
-                // Show result
                 const contentDiv = document.getElementById('aiContent');
-                contentDiv.innerHTML = marked.parse(result); // Use marked.js to render markdown
+                contentDiv.innerHTML = marked.parse(result);
                 document.getElementById('aiResult').classList.remove('hidden');
             }
         }
 
-        // Feature 2: Contact Rewrite
+        // --- TÍNH NĂNG 2: VIẾT LẠI TIN NHẮN ---
         async function rewriteMessage() {
             const input = document.getElementById('messageInput');
+            const btnRewrite = document.getElementById('btnRewrite');
             const originalText = input.value.trim();
             
             if (!originalText) return alert("Vui lòng nhập nội dung tin nhắn trước!");
 
             document.getElementById('rewriteLoading').classList.remove('hidden');
+            btnRewrite.disabled = true;
 
-            const systemPrompt = "Bạn là trợ lý giao tiếp chuyên nghiệp. Hãy viết lại nội dung tin nhắn của người dùng gửi cho một lập trình viên AI sao cho lịch sự, chuyên nghiệp, gãy gọn và ấn tượng hơn. Giữ nguyên ý chính. Chỉ trả về nội dung đã viết lại, không thêm lời dẫn.";
+            const systemPrompt = "Viết lại tin nhắn sau cho lịch sự, chuyên nghiệp hơn. Chỉ trả về nội dung đã sửa.";
             
             const result = await callGemini(originalText, systemPrompt);
 
             document.getElementById('rewriteLoading').classList.add('hidden');
+            btnRewrite.disabled = false;
 
             if (result) {
                 input.value = result.trim();
             }
         }
 
-        // --- EXISTING JS ---
-
-        // Typewriter Effect
+        // --- CÁC HIỆU ỨNG KHÁC ---
         const textElement = document.getElementById('typewriter');
         const phrases = ["AI Application Developer", "Data Science Enthusiast", "Future Engineer"];
         let phraseIndex = 0;
@@ -582,7 +568,6 @@
 
         function type() {
             const currentPhrase = phrases[phraseIndex];
-            
             if (isDeleting) {
                 textElement.textContent = currentPhrase.substring(0, charIndex - 1);
                 charIndex--;
@@ -590,40 +575,30 @@
                 textElement.textContent = currentPhrase.substring(0, charIndex + 1);
                 charIndex++;
             }
-
             let typeSpeed = isDeleting ? 50 : 100;
-
             if (!isDeleting && charIndex === currentPhrase.length) {
-                typeSpeed = 2000; // Pause at end
+                typeSpeed = 2000;
                 isDeleting = true;
             } else if (isDeleting && charIndex === 0) {
                 isDeleting = false;
                 phraseIndex = (phraseIndex + 1) % phrases.length;
                 typeSpeed = 500;
             }
-
             setTimeout(type, typeSpeed);
         }
 
         document.addEventListener('DOMContentLoaded', type);
 
-        // Mobile Menu Toggle
         function toggleMobileMenu() {
             const menu = document.getElementById('mobile-menu');
             menu.classList.toggle('hidden');
         }
 
-        // Form Submit Simulation
         function handleSubmit(e) {
             e.preventDefault();
             const toast = document.getElementById('toast');
             toast.classList.remove('translate-y-24');
-            
-            // Hide toast after 3 seconds
-            setTimeout(() => {
-                toast.classList.add('translate-y-24');
-            }, 3000);
-            
+            setTimeout(() => { toast.classList.add('translate-y-24'); }, 3000);
             e.target.reset();
         }
     </script>
